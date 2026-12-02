@@ -1,0 +1,5 @@
+com/labelly/util/NameUtilTest.class
+com/labelly/util/SignatureUtilTest.class
+com/labelly/util/PhoneUtilTest.class
+com/labelly/service/ContactServiceTest.class
+com/labelly/parser/LabelParserTest.class
